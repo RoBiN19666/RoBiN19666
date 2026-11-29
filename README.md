@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://robin19666.github.io/">
-    <img src="assets/nightcity-banner.gif" alt="Night City — интерактивное портфолио" width="100%">
+    <img src="assets/nightcity-banner.gif?v=2" alt="Night City — интерактивное портфолио" width="100%">
   </a>
   <br>
   <a href="https://robin19666.github.io/"><b>Открыть Night City →</b></a>
