@@ -1,13 +1,9 @@
 <div align="center">
 
-# RoBiN19666
-
 <p align="center">
   <a href="https://robin19666.github.io/">
     <img src="https://robin19666.github.io/assets/nightcity-banner.gif?v=4" alt="Night City — интерактивное портфолио" width="100%">
   </a>
-  <br>
-  <a href="https://robin19666.github.io/"><b>Открыть Night City →</b></a>
 </p>
 
 
