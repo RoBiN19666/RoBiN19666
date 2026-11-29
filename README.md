@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://robin19666.github.io/">
-    <img src="https://robin19666.github.io/assets/nightcity-banner.gif?v=5" alt="Night City — интерактивное портфолио" width="100%">
+    <img src="https://robin19666.github.io/assets/nightcity-banner.gif?v=6" alt="Night City — интерактивное портфолио" width="100%">
   </a>
 </p>
 
